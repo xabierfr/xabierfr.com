@@ -70,3 +70,4 @@ code{font-size:.87em;overflow-wrap:anywhere}
 @media(max-width:600px){.intro{padding:48px 24px 22px}.intro .home-introduction p{font-size:16px}.home-introduction{margin-top:24px}.library{padding-top:12px}}
 .results-introduction{max-width:610px;margin:0}.results-introduction+.result-list{margin-top:45px}
 .video-space{aspect-ratio:1920/882;min-height:0;background:transparent}.video-space video{display:block;height:auto;aspect-ratio:1920/882}
+.reader{overflow-anchor:none}

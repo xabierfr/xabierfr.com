@@ -59,6 +59,9 @@ async function openProject(index) {
   clearAnimations();
   busy=false;
   closeButton.focus({preventScroll:true});
+  reader.scrollTop = 0;
+  dialog.scrollTop = 0;
+  requestAnimationFrame(() => { reader.scrollTop = 0; dialog.scrollTop = 0; });
 }
 async function closeProject() {
   if(!dialog.open)return;
@@ -91,4 +94,7 @@ document.querySelector('#next-project').addEventListener('click',()=>{
   populate((current+1)%projects.length);
   books[current].classList.add('selected');
   closeButton.focus({preventScroll:true});
+  reader.scrollTop = 0;
+  dialog.scrollTop = 0;
+  requestAnimationFrame(() => { reader.scrollTop = 0; dialog.scrollTop = 0; });
 });
