@@ -1,1 +1,44 @@
- 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf9">
+  <meta name="description" content="Projects, ideas and experiments by Xabier.">
+  <title>xabierfr</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f6f6f3'/%3E%3Cpath d='M9 8l14 16M23 8L9 24' stroke='%23181818' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case-studies.css">
+  <script src="projects.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main id="home" class="home">
+    <header class="intro">
+      <h1>welcome to my portfolio!</h1>
+      <div class="home-introduction">
+        <p>Hi there! My name is Xabi, a law and Imperial College graduate. This is the space I use to post the stuff I am working on, ideas that come to mind, and just whatever I find interesting.</p>
+        <p>Because there is nothing I like more than strangers stroking my ego, feel free to reach out to me at <a href="mailto:xabier.fernandez.ruiz@gmail.com">xabier.fernandez.ruiz@gmail.com</a> if there is anything that catches your eye!</p>
+      </div>
+    </header>
+    <section class="library" aria-label="Projects">
+      <div class="books">
+        <button class="book" data-project="0" aria-label="Open Pecan"><span class="book-art art-0" aria-hidden="true"></span><span class="book-caption">Pecan</span></button>
+        <button class="book" data-project="1" aria-label="Open Ayuda"><span class="book-art art-1" aria-hidden="true"></span><span class="book-caption">Ayuda</span></button>
+        <button class="book" data-project="2" aria-label="Open Tributo"><span class="book-art art-2" aria-hidden="true"></span><span class="book-caption">Tributo</span></button>
+      </div>
+    </section>
+  </main>
+  <dialog id="project" aria-labelledby="project-title">
+    <div class="transition" aria-hidden="true"><div class="opening-pages"><div></div><div></div></div><div class="flying-book"><span class="book-art"></span></div></div>
+    <div class="reader">
+      <nav class="reader-nav" aria-label="Project navigation"><button id="close-project" aria-label="Close project and return to projects">Close <span aria-hidden="true">×</span></button></nav>
+      <article>
+        <header class="project-hero"><h2 id="project-title"></h2><p id="project-description" class="project-description"></p></header>
+        <div id="project-content"></div>
+        <footer class="project-footer"><button id="back-to-projects">Back to the projects <span aria-hidden="true">↗</span></button><button id="next-project">Next project <span aria-hidden="true">→</span></button></footer>
+      </article>
+    </div>
+  </dialog>
+</body>
+</html>
