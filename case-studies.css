@@ -71,3 +71,36 @@ code{font-size:.87em;overflow-wrap:anywhere}
 .results-introduction{max-width:610px;margin:0}.results-introduction+.result-list{margin-top:45px}
 .video-space{aspect-ratio:1920/882;min-height:0;background:transparent}.video-space video{display:block;height:auto;aspect-ratio:1920/882}
 .reader{overflow-anchor:none}
+
+/* Pecan case-study layout updates. */
+.pecan-intro-logo{margin:0;align-self:center;width:100%}.pecan-intro-logo img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:700px){.pecan-intro-logo{max-width:360px;margin:0 auto}}
+
+/* Stack this heading above its full-width copy. */
+.story-section.pecan-pivot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.pecan-pivot h3{float:none;width:100%;max-width:none;margin:0 0 35px}
+.pecan-pivot .prose{display:block;max-width:none;width:100%}
+.pecan-pivot .pivot-reasons{list-style:none;counter-reset:reason;padding:0 0 0 2.5em;margin:0 0 22px;font-size:18px;line-height:1.65;letter-spacing:-.013em}
+.pivot-reasons li{counter-increment:reason;margin:0 0 12px;padding-left:1.5em;position:relative}
+.pivot-reasons li:before{font-weight:700;position:absolute;left:0;content:counter(reason) ") ";font-variant-numeric:tabular-nums}
+@media(max-width:700px){.pecan-pivot h3{float:none;width:auto;margin:0 0 25px}.pecan-pivot .pivot-reasons{font-size:17px;line-height:1.6}}
+
+.story-section.pecan-commercial{padding-bottom:35px;min-height:0}
+.pecan-commercial+.results-section{padding-top:25px}
+.pecan-commercial+.results-section>.result-list{margin-top:0}
+
+.story-section.pecan-first-pilots{display:block}
+.pecan-first-pilots h3,.pecan-first-pilots .prose{width:100%;max-width:none}
+
+@media(max-width:700px){.story-section.pecan-pivot{grid-template-columns:1fr}}
+
+.pecan-ui-figure{padding-bottom:40px}
+.story-section.pecan-pivot{padding-top:50px}
+.story-section.pecan-first-pilots{padding-bottom:50px}
+.story-section.pecan-commercial{padding-top:50px}
+@media(max-width:700px){
+ .story-section.pecan-pivot,.story-section.pecan-commercial{padding-top:32.5px}
+ .story-section.pecan-first-pilots{padding-bottom:32.5px}
+}
+
+.pecan-commercial+.results-section .results-closing{max-width:none;width:100%;margin-left:0;margin-right:0}
