@@ -1,0 +1,50 @@
+
+.reading-library{padding:100px 24px 90px;text-align:center}
+.reading-shelf{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));align-items:end;gap:90px 9px;margin:65px auto 95px;width:min(1120px,100%);padding:0 18px}
+.reading-slot{display:flex;align-items:flex-end;justify-content:center;min-width:0;position:relative;isolation:isolate;height:330px}
+.reading-slot:before{content:"";position:absolute;bottom:-5px;left:-10%;right:-10%;height:12px;background:#39362b35;filter:blur(6px);border-radius:50%;z-index:-1}
+.reading-volume{display:block;position:relative;height:calc(var(--height)*.8px);max-height:100%;max-width:100%;transform:rotate(var(--lean));transform-origin:50% 100%;transition:transform .2s ease;color:inherit;text-decoration:none;margin:0}
+.reading-volume img{display:block;width:auto;height:100%;max-width:100%;filter:drop-shadow(1px 2px 1px #302c2220)}
+.reading-volume:is(:hover,:focus-visible){transform:translateY(-10px) rotate(var(--lean));z-index:2}
+.reading-volume:focus-visible{outline:2px solid #264cba;outline-offset:8px}
+.reading-caption{position:absolute;top:calc(100% + 22px);left:50%;transform:translateX(-50%) rotate(calc(-1 * var(--lean,0deg)));transform-origin:50% 0;font-size:14px;line-height:1.4;width:170px;opacity:0;pointer-events:none}
+.reading-caption small{display:block;color:#62625e;font-size:12px}
+.reading-volume:is(:hover,:focus-visible) .reading-caption{opacity:1}
+@media(max-width:900px){.reading-shelf{grid-template-columns:repeat(5,minmax(0,1fr));max-width:640px}.reading-slot{height:300px}.reading-volume{height:calc(var(--height)*.73px)}}
+@media(max-width:520px){.reading-library{padding:75px 16px}.reading-shelf{grid-template-columns:repeat(3,minmax(0,1fr));padding:0 10px;column-gap:12px}.reading-slot{height:260px}.reading-volume{height:calc(var(--height)*.63px)}.reading-caption{width:120px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.reading-volume{transition:none}}
+
+/* Single-row trial; the previous responsive layout is saved in reading-wrapped.css. */
+.reading-library>.reading-shelf{display:flex;flex-wrap:nowrap;align-items:flex-end;justify-content:center;gap:8px;width:max-content;max-width:none;min-width:100%;padding:20px 40px 70px;margin:45px 0 0}
+.reading-library{overflow-x:auto;overscroll-behavior-x:contain}
+.reading-shelf>.reading-slot{flex:0 0 auto;width:auto;height:330px}
+.reading-shelf .reading-volume{height:calc(var(--height)*.8px);max-width:none}
+.reading-shelf .reading-volume img{max-width:none}
+.reading-shelf .reading-slot:before{left:-6px;right:-6px}
+@media(max-width:900px){.reading-library>.reading-shelf{justify-content:flex-start;min-width:0}}
+
+/* Remove transparent side gutters in the two new spine layouts, without rescaling their artwork. */
+.reading-volume.reading-bets{aspect-ratio:266/2155}
+.reading-volume.reading-feynman{aspect-ratio:264/2172}
+.reading-shelf .reading-bets img,.reading-shelf .reading-feynman img{position:absolute;top:0;left:0;height:100%;width:auto;max-width:none}
+.reading-shelf .reading-bets img{transform:translateX(-32.0548%)}
+.reading-shelf .reading-feynman img{transform:translateX(-31.76796%)}
+.review-art:has(img[src$="reading-bets.png"]) img,.review-art:has(img[src$="reading-feynman.png"]) img{position:absolute;left:50%;top:0;height:100%;width:auto;max-width:none;transform:translateX(-50%)}
+
+
+
+
+/* Plain shelf captions: title, author, then the short personal takeaway. */
+.reading-library>.reading-shelf{padding-bottom:190px}
+.reading-shelf .reading-caption{width:min(260px,calc(100vw - 32px));white-space:normal;line-height:1.4;text-align:center;transform:translateX(calc(-50% + var(--caption-shift,0px))) rotate(calc(-1 * var(--lean,0deg)))}
+.reading-shelf .reading-caption .reading-takeaway{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:#62625e;letter-spacing:0}
+.reading-shelf .reading-volume:is(:hover,:focus-visible) .reading-caption{opacity:0}
+.reading-shelf .reading-volume.caption-visible .reading-caption{opacity:1}
+.reading-slot:has(.caption-visible){z-index:5}
+.reading-shelf .reading-volume.caption-visible{transform:translateY(-10px) rotate(var(--lean))}
+@media(prefers-reduced-motion:reduce){.reading-shelf .reading-volume.caption-visible{transform:rotate(var(--lean))}}
+
+/* Fit the college spine's visible artwork without stretching the transparent image gutters. */
+.reading-volume.reading-college{aspect-ratio:236/2172}
+.reading-shelf .reading-college img{position:absolute;top:0;left:0;height:100%;width:auto;max-width:none;transform:translateX(-33.977901%)}
+.review-art:has(img[src$="reading-college.png"]) img{position:absolute;left:50%;top:0;height:100%;width:auto;max-width:none;transform:translateX(-50%)}

@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 735 1745 1250" role="img" aria-labelledby="title desc">
+<title id="title">Startup systems diagram</title>
+<desc id="desc">The AFTER sketch from the original Business Model Design model, preserving all labeled variables, their positions, feedback-loop markers and directed connections.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#536775" /></marker></defs>
+<rect x="180" y="735" width="1745" height="1250" fill="#faf9f5" />
+<path d="M725.0 1155.0Q648.0 1155.0 567.0 1155.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M747.0 1154.3Q794.0 1151.5 929.0 1157.6" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M1309.0 1155.4Q1262.0 1153.0 1127.0 1158.2" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M1331.0 1156.0Q1431.5 1156.0 1538.0 1156.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M649.6 1301.0Q639.5 1247.0 684.4 1220.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="692.4" y="1213.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M633.0 1385.2Q482.0 1332.5 681.1 1220.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="689.1" y="1213.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">-</text>
+<path d="M1035.2 1216.0Q1051.0 1334.0 977.0 1364.8" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="985.0" y="1357.8" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M875.0 1414.7Q261.0 1760.5 710.2 1220.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="718.2" y="1213.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M875.0 1388.2Q831.5 1390.0 834.2 1317.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="842.2" y="1310.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1073.6 1216.0Q1109.5 1258.5 1112.0 1338.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1120.0" y="1331.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1107.9 1216.0Q1234.5 1301.5 1238.0 1408.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1246.0" y="1401.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1074.2 1400.0Q1028.5 1436.5 977.0 1411.1" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="985.0" y="1404.1" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1240.1 1470.0Q1241.5 1510.5 1174.0 1509.1" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1182.0" y="1502.1" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1309.0 1446.4Q1391.0 1455.0 1378.8 1504.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1386.8" y="1497.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M749.0 1682.0Q672.0 1682.0 591.0 1682.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M771.0 1681.3Q818.0 1678.5 953.0 1684.6" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M1333.0 1682.4Q1286.0 1680.0 1151.0 1685.2" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M1355.0 1683.0Q1455.5 1683.0 1562.0 1683.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<path d="M1426.0 1547.7Q2064.5 1695.0 1356.0 1805.6" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1364.0" y="1798.6" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1089.9 1743.0Q1144.0 1820.0 1236.0 1817.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1244.0" y="1810.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1062.0 1514.3Q915.0 1531.0 771.0 1671.3" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="779.0" y="1664.3" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1316.0 1531.2Q990.5 1508.5 794.4 1685.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="802.4" y="1678.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1046.1 1743.0Q1040.5 1794.5 1002.9 1831.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1010.9" y="1824.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M899.6 1893.0Q804.0 1934.5 760.2 1864.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="768.2" y="1857.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M688.9 1802.0Q617.5 1759.5 694.0 1736.1" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="702.0" y="1729.1" font-family="Arial,sans-serif" font-size="17" fill="#273b49">-</text>
+<path d="M1236.0 1826.8Q209.0 2029.5 891.5 1417.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="899.5" y="1410.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M911.2 1893.0Q223.5 2249.5 553.4 1062.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="561.4" y="1055.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M591.7 1000.0Q719.0 867.0 828.0 1008.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="836.0" y="1001.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M903.0 1017.4Q1476.5 774.5 1779.9 1397.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1787.9" y="1390.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">-</text>
+<path d="M1041.3 1635.0Q1025.0 1552.5 944.4 1417.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="952.4" y="1410.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M833.9 1317.0Q830.5 1386.0 775.0 1396.5" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="783.0" y="1389.5" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1062.0 1522.3Q1028.0 1531.0 947.8 1417.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="955.8" y="1410.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M502.0 1572.7Q628.5 1588.0 690.4 1442.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="698.4" y="1435.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">-</text>
+<path d="M426.2 1535.0Q24.5 935.5 801.0 1032.6" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="809.0" y="1025.6" font-family="Arial,sans-serif" font-size="17" fill="#273b49">-</text>
+<path d="M1726.0 1446.7Q1288.5 1565.0 1317.4 1221.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1325.4" y="1214.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1486.0 1413.0Q1408.5 1408.5 1332.6 1221.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1340.6" y="1214.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1487.0 1306.9Q1398.5 1322.5 1338.4 1221.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1346.4" y="1214.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1459.8 1592.0Q1451.0 1584.0 1368.9 1686.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1376.9" y="1679.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1464.0 1583.1Q1260.5 1604.0 1333.0 1672.6" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1341.0" y="1665.6" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1676.1 1390.0Q1668.5 1450.0 1624.0 1437.1" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1632.0" y="1430.1" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1684.4 1390.0Q1692.5 1446.5 1726.0 1440.5" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1734.0" y="1433.5" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M1273.4 1408.0Q1376.5 1315.0 1603.0 1347.8" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1611.0" y="1340.8" font-family="Arial,sans-serif" font-size="17" fill="#273b49">-</text>
+<path d="M880.2 1417.0Q737.0 1514.0 758.2 1669.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="766.2" y="1662.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M660.0 827.0Q835.0 824.5 849.5 1008.0" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="857.5" y="1001.0" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<path d="M420.9 1535.0Q-24.5 1007.0 520.0 848.4" fill="none" stroke="#536775" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="528.0" y="841.4" font-family="Arial,sans-serif" font-size="17" fill="#273b49">+</text>
+<rect x="934" y="1113" width="188" height="98" fill="#faf9f5" stroke="#273b49" stroke-width="2" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1028" y="1167.0">Patient user base</tspan></text>
+<ellipse cx="552" cy="1155" rx="14" ry="9" fill="#faf9f5" stroke="#536775" />
+<circle cx="736" cy="1155" r="7" fill="#faf9f5" stroke="#273b49" />
+<rect x="674" y="1163" width="124" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="736" y="1185.0">Patient</tspan><tspan x="736" y="1203.0">Adopting</tspan></text>
+<ellipse cx="1553" cy="1156" rx="14" ry="9" fill="#faf9f5" stroke="#536775" />
+<circle cx="1320" cy="1156" r="7" fill="#faf9f5" stroke="#273b49" />
+<rect x="1273" y="1164" width="94" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1320" y="1186.0">Patient</tspan><tspan x="1320" y="1204.0">Abandoning</tspan></text>
+<rect x="880" y="1360" width="92" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="926" y="1391.0">Credibility</tspan></text>
+<rect x="772" y="1276" width="126" height="36" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="835" y="1281.0">Avg. willingness</tspan><tspan x="835" y="1299.0">to pay from</tspan><tspan x="835" y="1317.0">patients</tspan></text>
+<rect x="638" y="1383" width="132" height="54" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="704" y="1406.0">Price for</tspan><tspan x="704" y="1424.0">patients</tspan></text>
+<rect x="616" y="1306" width="82" height="70" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="657" y="1337.0">Nº of</tspan><tspan x="657" y="1355.0">games</tspan></text>
+<rect x="1048" y="1343" width="130" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1113" y="1365.0">Use and</tspan><tspan x="1113" y="1383.0">engagement data</tspan></text>
+<rect x="1174" y="1413" width="130" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1239" y="1435.0">Clinical</tspan><tspan x="1239" y="1453.0">outcomes data</tspan></text>
+<rect x="1067" y="1482" width="102" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1118" y="1513.0">White papers</tspan></text>
+<rect x="1321" y="1509" width="100" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1371" y="1531.0">Clinical</tspan><tspan x="1371" y="1549.0">trials</tspan></text>
+<rect x="1241" y="1789" width="110" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1296" y="1811.0">Clinician</tspan><tspan x="1296" y="1829.0">endorsements</tspan></text>
+<rect x="958" y="1640" width="188" height="98" fill="#faf9f5" stroke="#273b49" stroke-width="2" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1052" y="1694.0">Doctor user base</tspan></text>
+<ellipse cx="576" cy="1682" rx="14" ry="9" fill="#faf9f5" stroke="#536775" />
+<circle cx="760" cy="1682" r="7" fill="#faf9f5" stroke="#273b49" />
+<rect x="699" y="1690" width="122" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="760" y="1721.0">Doctor Adopting</tspan></text>
+<ellipse cx="1577" cy="1683" rx="14" ry="9" fill="#faf9f5" stroke="#536775" />
+<circle cx="1344" cy="1683" r="7" fill="#faf9f5" stroke="#273b49" />
+<rect x="1289" y="1691" width="110" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1344" y="1713.0">Doctor</tspan><tspan x="1344" y="1731.0">Abandoning</tspan></text>
+<rect x="903" y="1836" width="136" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="971" y="1849.0">Avg. willingness</tspan><tspan x="971" y="1867.0">to pay per</tspan><tspan x="971" y="1885.0">business</tspan></text>
+<rect x="680" y="1807" width="122" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="741" y="1829.0">Price for</tspan><tspan x="741" y="1847.0">doctors</tspan></text>
+<rect x="508" y="1005" width="108" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="562" y="1027.0">VR</tspan><tspan x="562" y="1045.0">integration</tspan></text>
+<rect x="806" y="1013" width="92" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="852" y="1044.0">Interactivity</tspan></text>
+<rect x="351" y="1300" width="124" height="124" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#252a2b">
+<tspan x="413" y="1367.0">R</tspan>
+</text>
+<rect x="704" y="1244" width="66" height="66" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#252a2b">
+<tspan x="737" y="1282.0">B</tspan>
+</text>
+<rect x="546" y="1410" width="74" height="74" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#252a2b">
+<tspan x="583" y="1452.0">R</tspan>
+</text>
+<rect x="835" y="1752" width="70" height="70" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#252a2b">
+<tspan x="870" y="1792.0">B</tspan>
+</text>
+<rect x="1531" y="1753" width="72" height="72" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#252a2b">
+<tspan x="1567" y="1794.0">R</tspan>
+</text>
+<rect x="397" y="1540" width="100" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="447" y="1562.0">Digitalization</tspan><tspan x="447" y="1580.0">(app based)</tspan></text>
+<rect x="1492" y="1271" width="102" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1543" y="1293.0">Device wear</tspan><tspan x="1543" y="1311.0">down</tspan></text>
+<rect x="1491" y="1391" width="128" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1555" y="1413.0">Caregiver</tspan><tspan x="1555" y="1431.0">fatigue</tspan></text>
+<rect x="1731" y="1402" width="128" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1795" y="1433.0">Patient fatigue</tspan></text>
+<rect x="1429" y="1597" width="130" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1494" y="1628.0">Staff turnover</tspan></text>
+<rect x="1469" y="1551" width="108" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1523" y="1582.0">Competition</tspan></text>
+<rect x="1608" y="1333" width="144" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="1680" y="1355.0">Lack of perceived</tspan><tspan x="1680" y="1373.0">improvement</tspan></text>
+<rect x="922" y="1488" width="42" height="42" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#252a2b">
+<tspan x="943" y="1514.0">R</tspan>
+</text>
+<rect x="525" y="802" width="130" height="52" fill="#faf9f5" />
+<text text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#252a2b">
+<tspan x="590" y="824.0">Music</tspan><tspan x="590" y="842.0">integration</tspan></text>
+</svg>

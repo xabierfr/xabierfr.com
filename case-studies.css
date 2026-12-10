@@ -25,7 +25,7 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}a:hove
 .result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8vw;border-top:1px solid #deded7;padding:40px 0 50px}
 .result .result-number{font-size:clamp(65px,9vw,135px);line-height:1;letter-spacing:-.06em;margin:0}
 .result h4{font-size:25px;letter-spacing:-.025em;line-height:1.23;font-weight:500;margin:0 0 18px}
-.result p{max-width:580px}.results-closing{max-width:610px;margin:60px 0 0 auto}
+.result p{max-width:580px}.results-closing{max-width:none;width:100%;margin:60px 0 0}
 .technical-section{padding:10px 7vw 75px;max-width:1400px;margin:auto}
 details{border-top:1px solid #dadad3}
 details:last-child{border-bottom:1px solid #dadad3}
@@ -72,7 +72,6 @@ code{font-size:.87em;overflow-wrap:anywhere}
 .video-space{aspect-ratio:1920/882;min-height:0;background:transparent}.video-space video{display:block;height:auto;aspect-ratio:1920/882}
 .reader{overflow-anchor:none}
 
-/* Pecan case-study layout updates. */
 .pecan-intro-logo{margin:0;align-self:center;width:100%}.pecan-intro-logo img{display:block;width:100%;height:auto;object-fit:contain}
 @media(max-width:700px){.pecan-intro-logo{max-width:360px;margin:0 auto}}
 
@@ -103,4 +102,30 @@ code{font-size:.87em;overflow-wrap:anywhere}
  .story-section.pecan-first-pilots{padding-bottom:32.5px}
 }
 
-.pecan-commercial+.results-section .results-closing{max-width:none;width:100%;margin-left:0;margin-right:0}
+/* Ayuda opens on the right; reserve the left column for a purposeful visual. */
+.ayuda-intro>.intro-copy{grid-column:2;grid-row:1;min-width:0}
+.ayuda-intro>.image-space{grid-column:1;grid-row:1;min-width:0}
+/* Expanded disclosures align with their headings rather than a distant right column. */
+.technical-section{max-width:none;width:100%;min-width:0}
+.technical-section details{min-width:0}
+.technical-section .detail-body{width:100%;max-width:none;margin:10px 0 48px;min-width:0;overflow-wrap:break-word}
+.technical-section .detail-body>p,.technical-section .detail-body>dl{max-width:75ch}
+.technical-section .detail-body .formula{max-width:100%;white-space:normal}
+.technical-section .federated-image{width:100%;max-width:1000px;margin:35px 0 0}
+.technical-section .federated-image img{max-width:100%;height:auto}
+@media(max-width:600px){
+ .ayuda-intro>.intro-copy{grid-column:1;grid-row:1}
+ .ayuda-intro>.image-space{grid-column:1;grid-row:2}
+ .ayuda-intro>.image-space:empty{display:none}
+ .technical-section .detail-body{margin-bottom:30px}
+}
+
+.ayuda-intro>.ayuda-context-figure{grid-column:1;grid-row:1;margin:0;min-width:0;align-self:center}
+.ayuda-context-figure img{display:block;width:100%;height:auto}
+.ayuda-context-figure figcaption{font-size:12px;line-height:1.5;color:#72726e;margin-top:10px;text-align:center}
+@media(max-width:600px){.ayuda-intro>.ayuda-context-figure{grid-column:1;grid-row:2;max-width:420px;margin:0 auto}}
+
+.tributo-law-figure{margin:0;min-width:0;width:100%;max-width:520px;justify-self:end}
+.tributo-law-video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#fff;border:1px solid #deded7}
+.tributo-law-figure figcaption{font-size:12px;line-height:1.5;color:#72726e;margin-top:12px}
+@media(max-width:600px){.tributo-law-figure{justify-self:center;max-width:420px}}
