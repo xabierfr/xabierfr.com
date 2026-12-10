@@ -1,3 +1,17 @@
+## Follow-up release approved, December 10, 2026
+
+The author now authorized pushing all follow-up local changes to the live website. This supersedes the local-only status below for this snapshot; later changes still require authorization. Greeting is “hi there!” with a further roughly 17% size increase and 17px introductory copy. Hover/focus on the white paper ball exposes the full essay title in a bold, wrapping caption constrained to the viewport. The photograph above Tributo results, white six-pose paper opening, matching essay-heading width and disclaimer are included. Ayuda and Tributo narrative revisions remain future author work, not part of this release.
+
+## Unpublished local follow-up, December 10, 2026
+
+After release `254e421`, the author requested local-only changes: homepage heading “hi there”; intro starts “My name is Xabi”; paper opening replaced with six held photographic poses over about 1.32 seconds. `paper-take.js` uses `assets/tat-unfold-six-poses.png` (3 columns × 2 rows, transparent PNG). Frame zero retains the original white-filtered ball; frames 1–5 use physically opened paper poses. There is no mesh distortion, fold interpolation or text crossfade. The reader stays flat and clean after opening. Image unavailable or reduced-motion preference opens the reader immediately. Closing during opening cancels the animation and restores scrolling/focus.
+
+The sprite was generated with the built-in image tool from the existing paper-ball reference: six photographic stages of one white paper ball physically decrumpling into a flat sheet, consistent fold structure, transparent background. A second background-extraction pass preserved the six poses and removed surrounding haze. Original generated images remain outside the project; the final transparent sprite is copied into assets. The live GitHub checkout remains unchanged during this follow-up.
+
+American-spelling audit was repeated across all editable site JS/HTML, including project narratives, essay and book takeaways. No listed British variants remain. Source URLs, proper names, external document captures and the archived original essay are preserved.
+
+The supplied Tributo photograph is now copied unchanged to `assets/tributo-presentation.jpg` and displayed uncropped immediately above “Hackathon results,” with a full-size link. The greeting is now “hi there!”. The essay heading and prose share a 960px maximum width. Photographic unfolding poses use a grayscale/brightness filter to keep the paper white without altering the six held poses. These follow-up changes remain local and unpublished.
+
 ## Current release status, December 10, 2026
 
 The author authorized publishing the complete local version to `xabierfr/xabierfr.com`, superseding earlier local-only restrictions for this snapshot. Future edits still require explicit publication authorization. The following historical notes document the design’s evolution; later approvals supersede earlier trials.
@@ -164,3 +178,5 @@ The owner clarified that they read How to Win at College, not How to Become a St
 - Captions retain the research-chat wording except the author's subsequent requested pyramid-caption change: “This diagram does not even consider interdependencies between branches or every possible external shock.” All work remains local.
 
 - Further author-approved essay edits: post-list paragraph starts “But” and its final sentence drops “So”; introductory sentence added to the hard-sciences paragraph without emphasis; supplied symbolic-regression/Deflex passage inserted between the AI computation and future-model sentences, retaining both supplied hyperlinks. Prose, list and endnotes widened from 740px to 960px; responsive mobile gutters unchanged. Local only.
+
+- Unpublished local refinement: “hi there!” enlarged by about 20% with responsive sizes. The author’s disclaimer is appended after the essay’s closing paragraph, before endnotes so footnotes remain at the very end. Only typos were corrected; wording and informal tone retained.

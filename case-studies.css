@@ -129,3 +129,5 @@ code{font-size:.87em;overflow-wrap:anywhere}
 .tributo-law-video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#fff;border:1px solid #deded7}
 .tributo-law-figure figcaption{font-size:12px;line-height:1.5;color:#72726e;margin-top:12px}
 @media(max-width:600px){.tributo-law-figure{justify-self:center;max-width:420px}}
+
+.project-image.tributo-pitch-photo{padding-bottom:0}
