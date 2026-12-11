@@ -1,12 +1,9 @@
 
-.personal-divider{position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;width:min(860px,calc(100% - 48px));min-height:440px;aspect-ratio:1.75;margin:70px auto 0;background:#d99b9f;border-radius:28px}
-.divider-lines{position:absolute;inset:22px 0;display:flex;flex-direction:column;justify-content:space-around;align-items:center;gap:12px;color:#743c45;opacity:.56;font-weight:700;font-size:clamp(15px,3.2vw,36px);line-height:1;letter-spacing:-.025em;white-space:nowrap}
-.portrait-space{position:relative;width:32%;aspect-ratio:3/4;display:grid;place-items:center;background:#f1ded2;border:0;border-radius:20px;transform:none;box-shadow:none;color:#866960;font-size:13px;text-align:center;padding:10px}
 .essay-library{text-align:center;padding:85px 24px 20px}
 
 .essay-library .books{margin:auto;width:max-content;min-width:160px}
 .home .library{flex:none}
-@media(max-width:600px){.personal-divider{min-height:340px;margin-top:55px;border-radius:20px;width:calc(100% - 32px)}.portrait-space{width:46%;border-radius:14px}.divider-lines{font-size:19px}.essay-library{padding-top:65px}}
+@media(max-width:600px){.essay-library{padding-top:65px}}
 
 .home .library{flex-direction:column;align-items:center;justify-content:flex-start;padding-top:45px}
 

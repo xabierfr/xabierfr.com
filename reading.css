@@ -14,7 +14,7 @@
 @media(max-width:520px){.reading-library{padding:75px 16px}.reading-shelf{grid-template-columns:repeat(3,minmax(0,1fr));padding:0 10px;column-gap:12px}.reading-slot{height:260px}.reading-volume{height:calc(var(--height)*.63px)}.reading-caption{width:120px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){.reading-volume{transition:none}}
 
-/* Single-row trial; the previous responsive layout is saved in reading-wrapped.css. */
+/* The approved reading shelf stays in one horizontally scrollable row. */
 .reading-library>.reading-shelf{display:flex;flex-wrap:nowrap;align-items:flex-end;justify-content:center;gap:8px;width:max-content;max-width:none;min-width:100%;padding:20px 40px 70px;margin:45px 0 0}
 .reading-library{overflow-x:auto;overscroll-behavior-x:contain}
 .reading-shelf>.reading-slot{flex:0 0 auto;width:auto;height:330px}
