@@ -27,7 +27,7 @@ function populate(index) {
   document.querySelector('#project-description').textContent = p.description;
   document.querySelector('#project-content').innerHTML = p.content;
   document.querySelector('#next-project').setAttribute('aria-label', `Open ${projects[(index + 1) % projects.length].title}`);
-  document.querySelector('#next-project').innerHTML = `${projects[(index + 1) % projects.length].title} <span aria-hidden="true">â†’</span>`;
+  document.querySelector('#next-project').innerHTML = `${projects[(index + 1) % projects.length].title} <span aria-hidden="true">&#8594;</span>`;
   dialog.style.setProperty('--accent', p.color);
   dialog.style.setProperty('--ink', p.ink);
   setArt(flying.querySelector('.book-art'), index);
