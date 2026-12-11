@@ -1,3 +1,7 @@
+## Ayuda copy release, December 11, 2026
+
+The author approved the edited Ayuda review (writing block 78326). The page now follows the origin, SMS prototype, Foundry prototype, operating workflow and closing narrative. Retain the author’s final wording, including the five-second average, simulated geolocation, capability filtering before scoring, and closing safety sentence. The map/caption, 75× banner, demo and dropdown explanations are preserved; status labels are DEPLOYED/AVAILABLE and “penalise” is spelled “penalize.” The demo appears immediately before “How it works.” This release changes Ayuda only. Separate local Pecan, essay and Tributo-video-control edits are not included.
+
 ## Follow-up release approved, December 10, 2026
 
 The author now authorized pushing all follow-up local changes to the live website. This supersedes the local-only status below for this snapshot; later changes still require authorization. Greeting is “hi there!” with a further roughly 17% size increase and 17px introductory copy. Hover/focus on the white paper ball exposes the full essay title in a bold, wrapping caption constrained to the viewport. The photograph above Tributo results, white six-pose paper opening, matching essay-heading width and disclaimer are included. Ayuda and Tributo narrative revisions remain future author work, not part of this release.
