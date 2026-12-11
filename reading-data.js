@@ -8,7 +8,7 @@ const readingCollection=[
     "author": "Robert K. Massie",
     "collection": "Pantheon",
     "height": 410,
-    "note": "The best biography and book I have ever read. If you are interested in history and learning more than you initially expected, this one is for you.",
+    "note": "The best biography and book I have ever read. Recommended for people who like coming out of a book learning a lot more than they expected.",
     "noteEmphasis": "and"
   },
   {
@@ -25,7 +25,7 @@ const readingCollection=[
     "author": "Phil Knight",
     "collection": "Pantheon",
     "height": 360,
-    "note": "The best autobiography I have read. Also a very interesting look at what it takes to build a business."
+    "note": "The best autobiography I have read. Also a very interesting look at what it takes to build a business. Super engaging prose."
   },
   {
     "key": "swan",
@@ -33,7 +33,7 @@ const readingCollection=[
     "author": "Nassim Nicholas Taleb",
     "collection": "Pantheon",
     "height": 355,
-    "note": "The sort of book that puts into words things you knew but didn’t know you knew. It will change the way you think."
+    "note": "The sort of book that puts into words things you knew but didn’t know you knew."
   },
   {
     "key": "calvin",
@@ -41,7 +41,7 @@ const readingCollection=[
     "author": "Bill Watterson",
     "collection": "Pantheon",
     "height": 355,
-    "note": "I love Calvin and Hobbes. The perfect combination of intelligence, humor, charm and sweetness."
+    "note": "I love Calvin and Hobbes. The perfect combination of humor and sweetness."
   },
   {
     "key": "zero-one",
@@ -49,7 +49,7 @@ const readingCollection=[
     "author": "Peter Thiel with Blake Masters",
     "collection": "Pantheon",
     "height": 300,
-    "note": "My favorite book on entrepreneurship, especially if you want to understand how Silicon Valley works."
+    "note": "Great to learn more about the Silicon Valley ethos."
   },
   {
     "key": "friends",
@@ -82,7 +82,7 @@ const readingCollection=[
     "author": "Cal Newport",
     "collection": "Pantheon",
     "height": 310,
-    "note": "Cal Newport writes very succinctly and tells you only what you need to know to become more efficient at work."
+    "note": "Cal Newport writes very succinctly. Tells you only what you need to know."
   },
   {
     "key": "be-useful",
@@ -90,7 +90,7 @@ const readingCollection=[
     "author": "Arnold Schwarzenegger",
     "collection": "Tier 2",
     "height": 345,
-    "note": "Practical advice on building a meaningful life and contributing to the lives of others."
+    "note": "Practical advice on building a meaningful life."
   },
   {
     "key": "chaos",
@@ -114,7 +114,7 @@ const readingCollection=[
     "author": "Robert K. Massie",
     "collection": "Tier 2",
     "height": 385,
-    "note": "Another classic by my favorite biographer. Shows how history can distort our view of someone who didn’t conform to the standards of their time."
+    "note": "Shows how history can distort our view of someone who didn’t conform to the standards of their time."
   },
   {
     "key": "roosevelt",
@@ -139,7 +139,7 @@ const readingCollection=[
     "author": "Stephen R. Covey",
     "collection": "Tier 2",
     "height": 345,
-    "note": "A useful framework for deciding what matters and making sure your actions reflect it."
+    "note": "A bunch of useful frameworks."
   },
   {
     "key": "college",
@@ -163,7 +163,7 @@ const readingCollection=[
     "author": "Alice Schroeder",
     "collection": "Tier 2",
     "height": 395,
-    "note": "A reminder that incredibly smart people can have deeply flawed lives and be capable of extraordinary things."
+    "note": "A reminder that people can have deeply flawed lives yet do extraordinary work. Shows the power of integrity over money."
   },
   {
     "key": "feynman",

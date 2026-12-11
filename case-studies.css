@@ -81,7 +81,7 @@ code{font-size:.87em;overflow-wrap:anywhere}
 .pecan-pivot .prose{display:block;max-width:none;width:100%}
 .pecan-pivot .pivot-reasons{list-style:none;counter-reset:reason;padding:0 0 0 2.5em;margin:0 0 22px;font-size:18px;line-height:1.65;letter-spacing:-.013em}
 .pivot-reasons li{counter-increment:reason;margin:0 0 12px;padding-left:1.5em;position:relative}
-.pivot-reasons li:before{font-weight:700;position:absolute;left:0;content:counter(reason) ") ";font-variant-numeric:tabular-nums}
+.pivot-reasons li:before{font-weight:700;position:absolute;left:0;content:counter(reason,upper-alpha) ") ";font-variant-numeric:tabular-nums}
 @media(max-width:700px){.pecan-pivot h3{float:none;width:auto;margin:0 0 25px}.pecan-pivot .pivot-reasons{font-size:17px;line-height:1.6}}
 
 .story-section.pecan-commercial{padding-bottom:35px;min-height:0}
@@ -131,3 +131,7 @@ code{font-size:.87em;overflow-wrap:anywhere}
 @media(max-width:600px){.tributo-law-figure{justify-self:center;max-width:420px}}
 
 .project-image.tributo-pitch-photo{padding-bottom:0}
+
+/* Keep this explanation full width, with the heading above its copy. */
+.story-section.ayuda-how{display:block}
+.ayuda-how h3,.ayuda-how .prose{width:100%;max-width:none}
