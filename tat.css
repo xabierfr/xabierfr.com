@@ -57,3 +57,7 @@ body:has(#post.unfolding) .tat-art{visibility:hidden}
 
 /* Full essay titles stay level, readable, and within the viewport. */
 .books .tat .tat-caption{top:calc(100% + 18px);width:min(420px,calc(100vw - 40px));max-width:none;white-space:normal;font-size:16px;font-weight:600;line-height:1.4;letter-spacing:-.015em;text-align:center;transform:translateX(calc(-50% + var(--tat-caption-shift,0px)))}
+
+
+/* Keep the writing discoverable without requiring hover; retain the quiet caption treatment. */
+.books .tat .tat-caption{top:calc(100% + 10px);width:min(300px,calc(100vw - 40px));max-width:none;opacity:1;font-size:14px;font-weight:400;line-height:1.35}

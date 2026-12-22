@@ -10,9 +10,13 @@ function positionTatCaption(button){
  caption.style.setProperty('--tat-caption-shift',shift+'px');
 }
 tatButtons.forEach((button,i)=>{
- const caption=button.querySelector('.tat-caption');caption.textContent=postDrafts[i].name;caption.id='tat-caption-'+i;
+ const caption=button.querySelector('.tat-caption'),name=postDrafts[i].name,split=name.indexOf(' but ');
+ if(split>=0)caption.replaceChildren(document.createTextNode(name.slice(0,split)+' '),document.createElement('br'),document.createTextNode(name.slice(split+1)));
+ else caption.textContent=name;
+ caption.id='tat-caption-'+i;
  button.setAttribute('aria-describedby',caption.id);button.setAttribute('aria-label','Read Throw-Away Thought: '+postDrafts[i].name);
  button.addEventListener('pointerenter',()=>positionTatCaption(button));button.addEventListener('focus',()=>positionTatCaption(button));
+ positionTatCaption(button);
 });
 window.addEventListener('resize',()=>tatButtons.forEach(positionTatCaption));
 function renderPost(i){
@@ -34,7 +38,7 @@ function openPost(i){
  document.querySelector('#close-post').focus({preventScroll:true});postReader.scrollTop=0;
  if(!unfold)return;
  const start=performance.now();
- function tick(now){const t=Math.min(1,(now-start)/1320);paint(t);postReader.style.opacity='0';if(t<1)frame=requestAnimationFrame(tick);else finishPaper();}
+ function tick(now){const t=Math.min(1,(now-start)/1050);paint(t);postReader.style.opacity='0';if(t<1)frame=requestAnimationFrame(tick);else finishPaper();}
  frame=requestAnimationFrame(tick);
 }
 function closePost(){finishPaper();postDialog.close();document.body.style.overflow='';document.title='xabierfr';opener?.focus({preventScroll:true});}
